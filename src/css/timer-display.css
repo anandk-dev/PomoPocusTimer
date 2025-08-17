@@ -1,0 +1,39 @@
+.timer-display {
+	width: 35%;
+	background-color: rgba(255, 255, 255, 0.1);
+    text-align: center  ;
+	opacity: 0.8;
+	padding: 20px;
+	border-radius: 20px;
+	margin: 50px auto;
+}
+.timer-menu {
+	display: flex;
+	justify-content: space-around;
+	cursor: pointer;
+	div{
+		padding: 5px 15px;
+	}
+}
+.timer-section {
+	.timer {
+		font-weight: bold;
+		font-size: 120px;
+	}
+}
+.timer-controller {
+	.control-btn {
+		cursor: pointer;
+		font-size: 30px;
+		color: rgb(186, 73, 73);
+		padding: 10px 15px;
+		border-radius: 5px;
+		border: none;
+		margin: 20px 0;
+	}
+}
+.btn-active {
+	background-color: rgb(217 145 145);
+    border: 1px solid transparent;
+    border-radius: 5px;
+}

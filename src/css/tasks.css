@@ -1,0 +1,116 @@
+.tasks-section {
+	width: 35%;
+	margin: 10px auto;
+	.tasks-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		border-bottom: 1px solid gray;
+		img {
+			cursor: pointer;
+		}
+	}
+	.tasks-manage-icon {
+		position: relative;
+	}
+	.tasks-clear-features {
+		display: none;
+		flex-direction: column;
+		position: absolute;
+		top: 0;
+		width: 175px;
+		right: 15px;
+		button {
+			padding: 10px;
+			border-radius: 5px;
+			border: none;
+			margin: 1px;
+			font-family: inherit;
+			font-size: 16px;
+		}
+		button:hover {
+			background-color: rgb(243, 81, 81);
+			transition: 2s;
+			color: white;
+		}
+	}
+	.success-message {
+		padding: 20px;
+		background-color: green;
+	}
+	.tasks-list {
+		display: flex;
+		flex-direction: column;
+		.add-btn {
+			width: 100%;
+			background-color: rgba(0, 0, 0, 0.1);
+			padding: 15px 0;
+			color: white;
+			border: dashed 2px rgba(255, 255, 255, 0.4);
+			img {
+				margin-right: 10px;
+			}
+		}
+		.add-task-section {
+			background-color: white;
+			color: black;
+			.add-note-btn {
+				width: 100%;
+				width: 100%;
+				padding: 15px;
+				background-color: transparent;
+				font-size: 18px;
+			}
+			.add-note-btn:hover {
+				background-color: rgb(907, 5, 3, 0.7);
+				border: none;
+				transition: 2s;
+				border-radius: 10px;
+			}
+
+			.task-submit-section {
+				width: 100%;
+				display: flex;
+				justify-content: space-evenly;
+				.btn {
+					width: 46%;
+					padding: 10px;
+					border: none;
+					margin: 5px;
+				}
+				.btn:hover {
+					background-color: rgb(907, 5, 3, 0.7);
+					transition: 2s;
+					border-radius: 5px;
+				}
+			}
+		}
+		.task-item {
+			background-color: white;
+			margin-bottom: 10px;
+			.task-controls {
+				display: flex;
+				cursor: pointer;
+				background-color: lightcoral;
+				padding: 20px;
+				justify-content: space-between;
+				align-items: center;
+			}
+		}
+		.finish-message {
+			padding: 20px;
+			font-size: 16px;
+			font-weight: bold;
+		}
+	}
+}
+.form-control {
+	padding: 20px;
+	width: 91%;
+	font-family: inherit;
+	border: none;
+	font-size: 20px;
+	background-color: rgb(0, 0, 0, 0.1);
+	outline: none;
+	border-bottom: 1px solid lightgrey;
+}
